@@ -1,0 +1,9 @@
+{
+  "name": "Galeteria Primo Polastro",
+  "short_name": "Primo Polastro",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#FBF5E8",
+  "theme_color": "#3E5C39",
+  "lang": "pt-BR"
+}
